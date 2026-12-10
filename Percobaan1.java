@@ -15,10 +15,10 @@ public class Percobaan1 {
         return faktor;
     }
     public static void main(String[] args) {
-        System.out.println(faktorialRekrusif(5));
-        System.out.println(faktorialIteratif(5));
-        System.out.println(faktorialRekrusif(5));
-        System.out.println(faktorialIteratif(5));
+        System.out.println(faktorialRekrusif(0));
+        System.out.println(faktorialIteratif(0));
+        System.out.println(faktorialRekrusif(1));
+        System.out.println(faktorialIteratif(1));
         System.out.println(faktorialRekrusif(5));
         System.out.println(faktorialIteratif(5));
     }
