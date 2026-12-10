@@ -4,7 +4,7 @@ public class Percobaan1 {
         if (n == 0) {
             return (1);
         } else {
-            return (n * faktorialRekrusif(n - 1));
+            return (n * faktorialRekrusif(n + 1));
         }
     }
     public static int faktorialIteratif(int n) {
@@ -15,11 +15,7 @@ public class Percobaan1 {
         return faktor;
     }
     public static void main(String[] args) {
-        System.out.println(faktorialRekrusif(4));
+        System.out.println(faktorialRekrusif(5));
         System.out.println(faktorialIteratif(0));
-        System.out.println(faktorialRekrusif(4));
-        System.out.println(faktorialIteratif(1));
-        System.out.println(faktorialRekrusif(4));
-        System.out.println(faktorialIteratif(5));
     }
 }
